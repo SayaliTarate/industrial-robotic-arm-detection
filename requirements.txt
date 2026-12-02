@@ -1,0 +1,15 @@
+playwright==1.51.0
+Pillow==11.1.0
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.49.0
+opencv-python==4.11.0.86
+numpy==1.26.4
+pycocotools==2.0.8
+tensorboard==2.19.0
+sentence-transformers==3.4.1
+openai==1.66.3
+streamlit==1.43.2
+pandas==2.2.3
+pyarrow==19.0.1
+jsonschema==4.26.0

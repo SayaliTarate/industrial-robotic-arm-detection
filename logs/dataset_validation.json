@@ -1,0 +1,14 @@
+{
+  "total_images": 89,
+  "total_annotations": 89,
+  "encoded_objects": 89,
+  "augmented_objects": 89,
+  "images_without_objects": 0,
+  "grid_collision_count": 0,
+  "image_size": 224,
+  "grid_size": 7,
+  "horizontal_flip_test": "PASSED",
+  "translation_test": "PASSED",
+  "tensor_validation": "PASSED",
+  "geometry_validation": "PASSED"
+}
